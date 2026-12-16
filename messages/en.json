@@ -1,0 +1,40 @@
+{
+  "common": {
+    "productName": "ShelfSpark",
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "english": "English",
+    "russian": "Русский",
+    "mainNavigation": "Main navigation"
+  },
+  "home": {
+    "eyebrow": "Product content studio",
+    "title": "Create product visuals with confidence.",
+    "description": "Upload a product photo, choose a workflow, and review every result before export.",
+    "emptyTitle": "Preview interface",
+    "emptyDescription": "This is an early scaffold of the product workspace. Project creation, photo upload, AI generation, and checkout are not available yet.",
+    "createProject": "Create your first project",
+    "comingSoon": "Coming soon"
+  },
+  "navigation": {
+    "home": "Home",
+    "projects": "Projects",
+    "settings": "Settings"
+  },
+  "metadata": {
+    "description": "Product visual content workspace — early preview"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try refreshing the page.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "goHome": "Go to home page"
+  },
+  "loading": {
+    "title": "Loading…"
+  }
+}
