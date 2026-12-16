@@ -37,7 +37,7 @@ The product is built around **product preservation**: the real product is cut ou
 - **Honest UI** — the landing screen does not pretend to be a working cabinet; unknown locales and paths return real HTTP 404.
 - **Accessible by default** — keyboard focus states, reduced-motion support, contrast-checked palette, 375px mobile layout.
 - **Strict toolchain** — Next.js 16.5, React 19.1, TypeScript 5.8 strict, ESLint 10 flat config, Vitest 5, Playwright 1.55.
-- **Reproducible install** — pinned Node `>=22.15.0 <23`, npm `10.9.2`, clean-install runbook in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+- **Reproducible install** — pinned Node `>=22.15.0 <23`, npm `10.9.2`, lockfile v3, clean-install runbook in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ---
 
@@ -61,9 +61,8 @@ Planned for the next slices (not installed yet): PostgreSQL + Drizzle/SQL migrat
 ## Quick start
 
 ```bash
-# 1. Install dependencies
-npm install
-# (if package-lock.json is present, use `npm ci` instead)
+# 1. Install dependencies from the lockfile
+npm ci
 
 # 2. Start the dev server
 npm run dev
