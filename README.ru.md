@@ -37,7 +37,7 @@ ShelfSpark — многоязычный SaaS для небольших e-commerc
 - **Честный UI** — стартовый экран не выдаёт себя за рабочий кабинет; неизвестные локали и пути возвращают настоящий HTTP 404.
 - **Доступность** — фокус с клавиатуры, поддержка reduced motion, проверенная контрастность, мобильная ширина 375px.
 - **Строгий toolchain** — Next.js 16.5, React 19.1, TypeScript 5.8 strict, ESLint 10 flat config, Vitest 5, Playwright 1.55.
-- **Воспроизводимая установка** — закреплены Node `>=22.15.0 <23`, npm `10.9.2`, lockfile v3; runbook чистой установки — в [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+- **Воспроизводимая установка** — закреплены Node `>=22.15.0 <23`, npm `10.9.2`; runbook чистой установки — в [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ---
 
@@ -61,8 +61,9 @@ ShelfSpark — многоязычный SaaS для небольших e-commerc
 ## Быстрый старт
 
 ```bash
-# 1. Установка зависимостей по lockfile
-npm ci
+# 1. Установка зависимостей
+npm install
+# (если package-lock.json присутствует, используйте `npm ci`)
 
 # 2. Запуск dev-сервера
 npm run dev
