@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="ShelfSpark — one product photo, a complete visual pack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#111a33"/>
+      <stop offset="100%" stop-color="#1b1230"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#5b8cff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5b8cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.86" cy="0.85" r="0.5">
+      <stop offset="0%" stop-color="#ff7a59" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff7a59" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2ff"/>
+      <stop offset="100%" stop-color="#ff8a65"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glow1)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glow2)"/>
+
+  <!-- abstract product card -->
+  <g transform="translate(1010 58)">
+    <rect x="0" y="0" width="190" height="204" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="18" y="18" width="154" height="112" rx="12" fill="url(#accent)" fill-opacity="0.22"/>
+    <circle cx="95" cy="74" r="30" fill="#ffffff" fill-opacity="0.16"/>
+    <rect x="18" y="146" width="104" height="10" rx="5" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="18" y="166" width="70" height="8" rx="4" fill="#ffffff" fill-opacity="0.2"/>
+  </g>
+
+  <g transform="translate(72 62)">
+    <rect x="0" y="0" width="168" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="18" cy="15" r="5" fill="#7aa2ff"/>
+    <text x="32" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c9d4ff" letter-spacing="0.4">MULTILINGUAL SAAS · SCAFFOLD</text>
+
+    <text x="0" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff" letter-spacing="-1.5">ShelfSpark</text>
+    <text x="2" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#c7d2e8">One product photo → a complete visual pack for sellers.</text>
+
+    <g transform="translate(0 188)">
+      <rect x="0" y="0" width="118" height="30" rx="15" fill="#7aa2ff" fill-opacity="0.16" stroke="#7aa2ff" stroke-opacity="0.45"/>
+      <text x="59" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#bcd0ff">Next.js 16</text>
+      <rect x="130" y="0" width="118" height="30" rx="15" fill="#7aa2ff" fill-opacity="0.16" stroke="#7aa2ff" stroke-opacity="0.45"/>
+      <text x="189" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#bcd0ff">React 19</text>
+      <rect x="260" y="0" width="150" height="30" rx="15" fill="#ff8a65" fill-opacity="0.14" stroke="#ff8a65" stroke-opacity="0.45"/>
+      <text x="335" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#ffd0c0">TypeScript strict</text>
+      <rect x="422" y="0" width="118" height="30" rx="15" fill="#ff8a65" fill-opacity="0.14" stroke="#ff8a65" stroke-opacity="0.45"/>
+      <text x="481" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#ffd0c0">next-intl</text>
+    </g>
+  </g>
+</svg>
